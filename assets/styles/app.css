@@ -37,8 +37,8 @@ h2 {
   border-bottom: 3px solid #000;
 }
 
-#navbar.show { 
-  top: -270px; 
+#navbar.hide { 
+  top: -370px; 
   transition: top 2.5s ease;
 }
 
